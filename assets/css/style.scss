@@ -1,0 +1,50 @@
+
+---
+---
+
+@import "{{ site.theme }}";
+
+/* Soft gray background with a subtle diagonal pattern */
+body {
+    background-color: #eef0f3;
+    background-image: repeating-linear-gradient(
+        135deg,
+        transparent 0px,
+        transparent 24px,
+        rgba(90, 105, 125, 0.025) 25px,
+        transparent 26px
+    );
+
+    color: #465260;
+}
+
+/* Makes the main content easier to read */
+section {
+    background: rgba(255, 255, 255, 0.85);
+    padding: 25px;
+    border: 1px solid #dce1e7;
+    border-radius: 10px;
+}
+
+/* Keeps headings readable */
+h1, h2, h3, h4 {
+    color: #253449;
+}
+
+/* Softer blue links */
+a {
+    color: #307da5;
+}
+
+/* Subtle dividing lines */
+hr {
+    background: #dce1e7;
+}
+
+/* Keeps the layout comfortable on smaller screens */
+@media screen and (max-width: 960px) {
+    section {
+        padding: 20px;
+        box-sizing: border-box;
+    }
+}
