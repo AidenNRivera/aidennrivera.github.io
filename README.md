@@ -34,9 +34,18 @@ Improved searching and sorting through HashMap and TreeMap collections, name ind
 
 Introduced SQLite database storage using JDBC, implemented persistent contact management, added prepared statements, and tested database indexing and query execution.
 
+
 ## Code Review
 
-This section will provide a link to my recorded code review, where I discuss the original application's limitations and the enhancements I planned for the capstone.
+As part of my CS 499 capstone, I recorded a code review of
+my original Contact Management System.
+
+In the review, I discuss the application's original design,
+identify areas that could be improved, and explain my planned
+enhancements in software design and engineering, algorithms
+and data structures, and databases.
+
+**[Watch My CS 499 Code Review](https://youtu.be/_myFFqCUCcg)**
 
 ## Project Artifacts
 
