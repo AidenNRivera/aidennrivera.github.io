@@ -47,9 +47,38 @@ and data structures, and databases.
 
 **[Watch My CS 499 Code Review](https://youtu.be/_myFFqCUCcg)**
 
+
 ## Project Artifacts
 
-This section will provide access to the original project, enhanced source code, and written enhancement narratives.
+The following artifacts demonstrate the improvements I made
+to my Contact Management System throughout CS 499.
+
+### Original Project
+
+This is the original Contact Management System developed
+during CS 320 before my capstone enhancements.
+
+[View Original Source Code](artifacts/original/)
+
+### Enhanced Project
+
+This is the final enhanced version of my Contact Management
+System, including software design improvements, algorithms
+and data structures enhancements, and SQLite database integration.
+
+The completed application passed 71 automated JUnit tests.
+
+[View Enhanced Source Code](artifacts/enhanced/)
+
+### Enhancement Narratives
+
+Each narrative explains the changes I made, the challenges
+I encountered, and what I learned during the enhancement process.
+
+- [Milestone Two: Software Design and Engineering](narratives/CS-499%20Milestone%20Two%20Narrative%20-%20Aiden%20Rivera.docx)
+- [Milestone Three: Algorithms and Data Structures](narratives/CS-499%20Milestone%20Three%20Narrative%20-%20Aiden%20Rivera.docx)
+- [Milestone Four: Databases](narratives/CS-499%20Milestone%20Four%20Narrative%20-%20Aiden%20Rivera.docx)
+
 
 ## Contact
 
