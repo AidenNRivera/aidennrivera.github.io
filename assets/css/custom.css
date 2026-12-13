@@ -1,0 +1,31 @@
+
+/* Soft gray background with a subtle diagonal pattern */
+html, body {
+    background-color: #eef0f3 !important;
+    background-image: repeating-linear-gradient(
+        135deg,
+        transparent 0px,
+        transparent 24px,
+        rgba(90, 105, 125, 0.04) 25px,
+        transparent 26px
+    ) !important;
+}
+
+/* White panel behind the portfolio content */
+section {
+    background: rgba(255, 255, 255, 0.88);
+    border: 1px solid #dce1e7;
+    border-radius: 10px;
+    padding: 25px;
+    box-sizing: border-box;
+}
+
+/* Darker headings for readability */
+h1, h2, h3, h4 {
+    color: #253449;
+}
+
+/* Softer blue links */
+a {
+    color: #307da5;
+}
